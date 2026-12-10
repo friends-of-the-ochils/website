@@ -1,4 +1,22 @@
+# History section: old newsletter and annual review pages now live under /history/
 /our-work/newsletters/annual-reviews-and-financial-reports/  /history/annual-reports/  301
 /our-work/newsletters/annual-reviews-and-financial-reports   /history/annual-reports/  301
 /our-work/newsletters/  /history/newsletters/  301
 /our-work/newsletters   /history/newsletters/  301
+
+# Keep repository notes off the website (they stay visible on GitHub)
+/CLAUDE.md / 302
+
+# Old documents removed because they showed personal contact details (Dec 2026)
+/wp-content/uploads/2014/01/FotO-membership-form.pdf /join-us/ 301
+/wp-content/uploads/2022/05/FOTO-membership-form-2022.pdf /join-us/ 301
+/wp-content/uploads/2018/06/FotO_Privacy_Notice.pdf /privacy-policy/ 301
+/wp-content/uploads/2014/01/FotO-membership-form.doc /join-us/ 301
+/wp-content/uploads/2011/12/FotO-membership-form.doc /join-us/ 301
+/wp-content/uploads/2011/12/FotO-membership-form.pdf /join-us/ 301
+
+# Word copies of newsletters removed (contained contact details); the redacted PDFs replace them (Dec 2026)
+/wp-content/uploads/2011/11/Autumn-Newsletter-2011.docx /wp-content/uploads/2011/11/Autumn-Newsletter-2011.pdf 301
+/wp-content/uploads/2011/11/Spring-Newsletter-2011.doc /wp-content/uploads/2011/11/Spring-Newsletter-2011.pdf 301
+/wp-content/uploads/2012/11/FotO-Newsletter-41.doc /wp-content/uploads/2012/11/FotO-Newsletter-41.pdf 301
+/wp-content/uploads/2013/11/FotO-Newsletter-Summer-2013.doc /wp-content/uploads/2013/11/FotO-Newsletter-Summer-2013.pdf 301
