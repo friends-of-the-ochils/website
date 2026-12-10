@@ -48,3 +48,10 @@ The CMS at `/admin` commits straight to `main`, so its uploads bypass this check
 - Before merging it, merge `main` into `history-archive` first and resolve conflicts there (usually only `_redirects`: keep both sets of lines). It was last brought up to date with `main` in December 2026.
 - It keeps a redacted copy of the 2009-10 annual report, which `main` removed. When it is merged, drop the `Annual-Report-2009-2010.pdf` redirect from `_redirects` so the History page link works.
 - Check any new archive documents with the rule above before they go into the branch.
+
+## How FotO work is coordinated
+
+- GitHub `main` is the single source of truth: it is the live site. Every session, local copy and the CMS start from it, so pull before working.
+- The "FoTO website" Claude Code project is the main home for FotO work. New jobs start as threads there, and its memory holds the background (including the December 2026 handover).
+- A separate cloud session is used only for quick changes on the move. It works on its own branch and opens a PR. When a change is merged, it sends the project a short note so the project's memory stays current.
+- Other Claude sessions on local machines are not used for FotO work.
