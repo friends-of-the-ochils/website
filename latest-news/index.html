@@ -158,7 +158,7 @@
   </div>
   <div id="fb-embed" style="display:none; text-align:center;">
     <iframe
-      src="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2FFriendsoftheochils&tabs=timeline&width=500&height=600&small_header=true&adapt_container_width=true&hide_cover=false&show_facepile=false"
+      data-src="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2FFriendsoftheochils&tabs=timeline&width=500&height=600&small_header=true&adapt_container_width=true&hide_cover=false&show_facepile=false"
       width="100%" height="600"
       style="border:none;overflow:hidden;max-width:500px;"
       scrolling="no" frameborder="0"
@@ -212,7 +212,10 @@
 <script>
 function loadFacebookFeed() {
   document.getElementById('fb-placeholder').style.display = 'none';
-  document.getElementById('fb-embed').style.display = 'block';
+  var embed = document.getElementById('fb-embed');
+  var frame = embed.querySelector('iframe');
+  if (!frame.src) frame.src = frame.getAttribute('data-src');
+  embed.style.display = 'block';
 }
 </script>
 
