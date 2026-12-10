@@ -40,3 +40,11 @@ If unsure whether something counts, treat it as personal and ask.
 ### Documents uploaded through the CMS
 
 The CMS at `/admin` commits straight to `main`, so its uploads bypass this check. When working in the repo, if you notice a document under `wp-content/uploads/` that has not been checked, flag it.
+
+## Branch: history-archive
+
+`history-archive` adds a History section (old newsletters and annual reviews under `/history/`). It is waiting for committee approval before it is merged into `main`.
+
+- Before merging it, merge `main` into `history-archive` first and resolve conflicts there (usually only `_redirects`: keep both sets of lines). It was last brought up to date with `main` in December 2026.
+- It keeps a redacted copy of the 2009-10 annual report, which `main` removed. When it is merged, drop the `Annual-Report-2009-2010.pdf` redirect from `_redirects` so the History page link works.
+- Check any new archive documents with the rule above before they go into the branch.
