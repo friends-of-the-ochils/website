@@ -1,0 +1,11 @@
+# Security headers for every page (Cloudflare Pages reads this file).
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: SAMEORIGIN
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=()
+
+# Keep the CMS out of search results and caches.
+/admin/*
+  X-Robots-Tag: noindex
+  Cache-Control: no-store
