@@ -4,6 +4,7 @@ backend:
   branch: main
   base_url: https://www.friendsoftheochils.org.uk
   auth_endpoint: /api/auth
+  auth_scope: public_repo
 
 
 media_folder: "wp-content/uploads/news"
